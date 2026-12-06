@@ -1,4 +1,4 @@
-<p align="center"><img src="media/nodal-token.png" alt="A red $NODAL coin with the Nodal mark, next to the facts: supply 1,000,000,000 fixed, network Robinhood Chain, launchpad Pons, contract announced at launch. Status: not launched." width="100%"></p>
+<p align="center"><img src="media/token.webp" alt="Screenshot of the top of nodaltrace.si/token: $NODAL, not launched, with the coin and the facts supply 1,000,000,000 fixed, network Robinhood Chain, launchpad Pons, contract announced at launch." width="100%"></p>
 
 # $NODAL
 
