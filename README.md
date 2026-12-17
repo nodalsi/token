@@ -10,7 +10,7 @@ The token for Nodal. Not launched yet: no contract and no price.
 
 **Supply** 1,000,000,000, fixed &nbsp;·&nbsp; **Network** Robinhood Chain &nbsp;·&nbsp; **Launchpad** Pons &nbsp;·&nbsp; **Contract** announced at launch
 
-2% tax on buys and sells, and a 0.5% fee per action. Protocol revenue is designed to buy back and burn $NODAL.
+2% tax on buys and sells, and a machine fee of 0.25% per action (0.1% between stablecoins), paid to Nodal until $NODAL trades. Protocol revenue is designed to buy back and burn $NODAL.
 
 **Any token called $NODAL today is not ours.** Not financial advice.
 
